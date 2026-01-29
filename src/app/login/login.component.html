@@ -1,0 +1,23 @@
+<div style="width:300px;margin:100px auto;">
+  <h2>Login</h2>
+
+  <input
+    type="text"
+    placeholder="Username"
+    [(ngModel)]="username"
+    style="width:100%;margin-bottom:10px;"
+  />
+
+  <input
+    type="password"
+    placeholder="Password"
+    [(ngModel)]="password"
+    style="width:100%;margin-bottom:10px;"
+  />
+
+  <button (click)="login()" style="width:100%;">
+    Login
+  </button>
+
+  <p style="color:red">{{ error }}</p>
+</div>
